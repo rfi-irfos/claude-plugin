@@ -1,6 +1,7 @@
 {
   "name": "rfi-irfos",
   "version": "1.0.0",
+  "displayName": "RFI-IRFOS Managed SOC",
   "description": "Check dependencies, domains and CVEs from Claude Code, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
   "author": {
     "name": "RFI-IRFOS",
@@ -20,5 +21,8 @@
     "iso27001",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://rfi-irfos.com/datenschutz/"
+  "privacyPolicyUrl": "https://rfi-irfos.com/datenschutz/",
+  "supportUrl": "mailto:contact@rfi-irfos.com",
+  "documentationUrl": "https://docs.rfi-irfos.com/en/mcp.html",
+  "termsOfServiceUrl": "https://rfi-irfos.com/agb/"
 }
