@@ -1,0 +1,24 @@
+{
+  "name": "rfi-irfos",
+  "version": "1.0.0",
+  "description": "Check dependencies, domains and CVEs from Claude Code, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
+  "author": {
+    "name": "RFI-IRFOS",
+    "email": "contact@rfi-irfos.com",
+    "url": "https://rfi-irfos.com"
+  },
+  "homepage": "https://docs.rfi-irfos.com/en/mcp.html",
+  "repository": "https://github.com/rfi-irfos/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "soc",
+    "vulnerabilities",
+    "osv",
+    "compliance",
+    "nis2",
+    "iso27001",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://rfi-irfos.com/datenschutz/"
+}

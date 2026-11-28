@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rfi-irfos/managed-soc",
+  "title": "RFI-IRFOS Managed SOC",
+  "description": "Check dependencies, domains and CVEs, map fixes to 13 compliance frameworks, run your managed SOC.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rfi-irfos.com/api/mcp"
+    }
+  ]
+}

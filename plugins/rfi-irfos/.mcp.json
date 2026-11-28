@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rfi-irfos": {
+      "type": "http",
+      "url": "https://mcp.rfi-irfos.com/api/mcp"
+    }
+  }
+}

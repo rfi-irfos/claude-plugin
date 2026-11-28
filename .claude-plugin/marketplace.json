@@ -1,0 +1,14 @@
+{
+  "name": "rfi-irfos",
+  "owner": { "name": "RFI-IRFOS", "email": "contact@rfi-irfos.com" },
+  "metadata": { "description": "RFI-IRFOS Managed SOC for Claude Code", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "rfi-irfos",
+      "source": "./plugins/rfi-irfos",
+      "description": "Check dependencies, domains and CVEs from Claude Code, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
+      "version": "1.0.0",
+      "category": "security"
+    }
+  ]
+}
