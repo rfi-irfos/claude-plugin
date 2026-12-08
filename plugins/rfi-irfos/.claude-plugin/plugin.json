@@ -1,8 +1,8 @@
 {
   "name": "rfi-irfos",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "displayName": "RFI-IRFOS Managed SOC",
-  "description": "Check dependencies, domains and CVEs from Claude Code, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
+  "description": "Block secrets before commit, scan code and Supabase migrations, check dependencies, domains and CVEs, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
   "author": {
     "name": "RFI-IRFOS",
     "email": "contact@rfi-irfos.com",
