@@ -13,7 +13,7 @@ Connects Claude Code to the RFI-IRFOS connector at `https://mcp.rfi-irfos.com/ap
 Your own workspace: findings with evidence and fix proposal, remediation board, compliance status and evidence, integrations and scans. Sign-in starts automatically (OAuth) the first time you use a workspace tool. Write actions need a separate permission on the consent screen and are audit-logged.
 
 ## Skills
-- `security-gate`: local secret filter before commit (like gitleaks), then a code and Supabase check.
+- `security-gate`: checks changed files for secrets and risky code before a commit, including Supabase migrations. Claude looks for secrets locally first and sends the remaining files to `scan_code`. It installs nothing on your machine.
 - `explain-finding`: a CVE, scanner line or finding in plain words, with urgency and fix.
 - `check-fix`: verify a fix closes the issue before merging.
 - `prepare-audit`: map measures to framework controls and list the gaps.

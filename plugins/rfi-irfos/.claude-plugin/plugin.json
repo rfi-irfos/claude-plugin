@@ -1,8 +1,8 @@
 {
   "name": "rfi-irfos",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "displayName": "RFI-IRFOS Managed SOC",
-  "description": "Block secrets before commit, scan code and Supabase migrations, check dependencies, domains and CVEs, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
+  "description": "Catch secrets before commit, scan code and Supabase migrations, check dependencies, domains and CVEs, map fixes to 13 compliance frameworks, and run your managed SOC once you sign in.",
   "author": {
     "name": "RFI-IRFOS",
     "email": "contact@rfi-irfos.com",

@@ -3,7 +3,7 @@
   "name": "com.rfi-irfos/managed-soc",
   "title": "RFI-IRFOS Managed SOC",
   "description": "Scan code, Supabase SQL, dependencies and domains, map fixes to compliance, run your managed SOC.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "remotes": [
     {
       "type": "streamable-http",
